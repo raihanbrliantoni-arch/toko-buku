@@ -9,6 +9,8 @@ Landing page toko buku sederhana: katalog tiga buku, formulir pembelian, dan tam
 
 **Demo:** https://raihanbrliantoni-arch.github.io/toko-buku/
 
+![Preview halaman toko buku](assets/preview.png)
+
 ## Fitur
 
 - Navbar sticky dengan navigasi anchor.
