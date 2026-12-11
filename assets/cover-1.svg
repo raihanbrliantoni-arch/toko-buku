@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="450" viewBox="0 0 300 450" role="img" aria-labelledby="t d">
+  <title id="t">Sampul Seporsi Mie Ayam Sebelum Mati</title>
+  <desc id="d">Ilustrasi sampul buku bernuansa krem dengan mangkuk mie ayam.</desc>
+  <rect width="300" height="450" fill="#f7e8c9"/>
+  <rect x="16" y="16" width="268" height="418" fill="none" stroke="#c98b3a" stroke-width="2"/>
+  <text x="150" y="56" text-anchor="middle" font-family="Georgia, serif" font-size="12" letter-spacing="3" fill="#8a5a1e">SEBUAH NOVEL</text>
+
+  <path d="M118 104c0-12 16-12 16 0" fill="none" stroke="#c98b3a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M142 96c0-14 18-14 18 0" fill="none" stroke="#c98b3a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M168 104c0-12 16-12 16 0" fill="none" stroke="#c98b3a" stroke-width="4" stroke-linecap="round"/>
+
+  <circle cx="150" cy="178" r="66" fill="#f0a64b"/>
+  <circle cx="150" cy="178" r="52" fill="#f7c877"/>
+  <path d="M108 174c10-16 24-16 34 0M132 166c10-16 24-16 34 0M156 174c10-16 24-16 34 0" fill="none" stroke="#fff3d6" stroke-width="5" stroke-linecap="round"/>
+  <path d="M96 178h108" stroke="#8a4a12" stroke-width="9" stroke-linecap="round"/>
+  <path d="M112 212c14 12 62 12 76 0" fill="none" stroke="#8a4a12" stroke-width="5" stroke-linecap="round"/>
+
+  <text x="150" y="292" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="700" letter-spacing="1" fill="#5a3410">SEPORSI</text>
+  <text x="150" y="326" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="700" letter-spacing="1" fill="#5a3410">MIE AYAM</text>
+  <text x="150" y="358" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" letter-spacing="1" fill="#8a4a12">SEBELUM MATI</text>
+
+  <path d="M120 386h60" stroke="#c98b3a" stroke-width="2"/>
+  <text x="150" y="414" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="2" fill="#8a5a1e">DEMO BOOKSTORE</text>
+</svg>

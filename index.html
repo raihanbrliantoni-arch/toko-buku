@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Toko Buku — demo landing page toko buku dengan katalog dan formulir pembelian.">
+    <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+    <title>Toko Buku — Demo Landing Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="brand">
+            <img src="assets/logo.svg" alt="" class="img-logo">
+            <span class="logo">Toko Buku</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#book">Katalog Buku</a></li>
+            <li><a href="#form">Form Pembelian</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero-content">
+        <h1>AYO BELANJA DI TOKO BUKU</h1>
+        <p>Buruan, banyak diskon minggu ini</p>
+        <a class="btn-hero" href="#book">Lihat Buku</a>
+    </header>
+
+    <main id="book" class="container-content">
+        <h2 class="section-title">Katalog Buku</h2>
+        <div class="books-grid">
+            <article class="card">
+                <img class="card-img" src="assets/cover-1.svg" alt="Sampul buku Seporsi Mie Ayam Sebelum Mati">
+                <div class="card-info">
+                    <h3 class="card-book-title">Seporsi Mie Ayam Sebelum Mati</h3>
+                    <p class="book-price">Rp 100.000</p>
+                    <p class="book-stock">Stok: 10</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <img class="card-img" src="assets/cover-2.svg" alt="Sampul buku Sisi Tergelap Surga">
+                <div class="card-info">
+                    <h3 class="card-book-title">Sisi Tergelap Surga</h3>
+                    <p class="book-price">Rp 75.000</p>
+                    <p class="book-stock">Stok: 5</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <img class="card-img" src="assets/cover-3.svg" alt="Sampul buku Cantik Itu Luka">
+                <div class="card-info">
+                    <h3 class="card-book-title">Cantik Itu Luka</h3>
+                    <p class="book-price">Rp 50.000</p>
+                    <p class="book-stock">Stok: 8</p>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <section id="form">
+        <h2 class="section-title">Formulir Pembelian</h2>
+
+        <form action="#" method="POST" class="container-form" id="order-form">
+            <label for="nama">Nama Pembeli</label>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+
+            <label for="telepon">Nomor Telepon</label>
+            <input type="tel" id="telepon" name="telepon" placeholder="Contoh: 081234567890" required>
+
+            <label for="buku">Pilih Buku</label>
+            <select id="buku" name="buku" required>
+                <option disabled selected value="">-- Pilih Buku --</option>
+                <option value="mie-ayam">Seporsi Mie Ayam Sebelum Mati</option>
+                <option value="sisi-tergelap">Sisi Tergelap Surga</option>
+                <option value="cantik-itu-luka">Cantik Itu Luka</option>
+            </select>
+
+            <label for="alamat">Alamat Pengiriman</label>
+            <textarea name="alamat" id="alamat" placeholder="Masukkan alamat lengkap" rows="3" required></textarea>
+
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+
+            <div class="form-actions">
+                <button type="submit">Kirim Pesanan</button>
+                <button type="reset" class="btn-reset">Batal</button>
+            </div>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Toko Buku — demo project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
